@@ -254,7 +254,7 @@ jobs:
             2>&1 | tee "$TRIAL_ROOT/evidence/recovery.log"
 
       - name: Upload directly downloadable yy
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: yinyang-linux-x86_64
           path: |
@@ -268,7 +268,7 @@ jobs:
 
       - name: Upload trial evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: yinyang-linux-trial-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/yinyang-trial/evidence
